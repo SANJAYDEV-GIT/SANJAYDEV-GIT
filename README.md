@@ -32,7 +32,7 @@ public class Sanjay {
 
     private final String[] skills = {
         "Core Java", "OOP", "JDBC",
-        "HTML", "CSS", "JavaScript","React.js"
+        "HTML", "CSS", "JavaScript",
         "MySQL", "Oracle SQL", "Git"
     };
 
@@ -58,6 +58,12 @@ public class Sanjay {
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+**Frameworks & Libraries**
+
+![React.js](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
+![Servlets/JSP](https://img.shields.io/badge/Servlets%2FJSP-007396?style=flat-square&logo=java&logoColor=white)
 
 **Databases & Backend**
 
@@ -96,9 +102,8 @@ public class Sanjay {
 
 | Project | Tech Stack | Description |
 |---------|-----------|-------------|
-| **Student Management System** | Java, OOP, Exception Handling | Console app with full CRUD operations. Clean 3-layer architecture with Student, StudentService, and Main layers. |
-| **Employee Management System** | Java, JDBC, MySQL, DAO Pattern | CRUD operations on employee records using JDBC and MySQL with DAO design pattern. |
-| **Quick Letter** | HTML, CSS, JavaScript | Browser-based letter formatter with semantic layout and print-ready CSS. |
+| **Blood-Donor Management System** | Core Java, Java8+, Hibernate, MySQL | Console app with full CRUD operations for blood donor records. Implements Hibernate ORM for efficient database operations with clean architecture. |
+| **E-commerce Website** | HTML, CSS, JavaScript, React.js, JSON-Server | Full-stack e-commerce platform with responsive UI, product management, cart functionality, and JSON-Server backend for data persistence. |
 | **Innovation Project** | Hardware Prototype, Tech | Real-world application demonstrating technical problem-solving skills. |
 
 ---
@@ -107,10 +112,10 @@ public class Sanjay {
 
 | Achievement | Details |
 |-------------|---------|
-| 🎓 **B.E. ECE** | Hindusthan Institute of Technology — CGPA: **8.20 / 10** (2022–2026) |
+| 🎓 **B.E. ECE** | Hindusthan Institute of Technology — CGPA: **7.51 / 10** (2022–2026) |
 | 📜 **Java Certification** | Udemy: Java Programming – Beginner to Master (2025) |
-| 📊 **HSC** | 81% (2021–2022) |
-| 📊 **SSLC** | 85% (2019–2020) |
+| 📊 **HSC** | 70.83% (2021–2022) |
+| 📊 **SSLC** | 71% (2019–2020) |
 
 ---
 
@@ -118,9 +123,9 @@ public class Sanjay {
 
 | Degree | Institution | Year | Score |
 |--------|-------------|------|-------|
-| B.E. Electronics & Communication Engineering | Hindusthan Institute of Technology | 2022–2026 | CGPA: 8.20 |
-| HSC (Class XII) | Muthusamy Gounder Matric HSC | 2021–2022 | 81% |
-| SSLC (Class X) | Muthusamy Gounder Matric HSC | 2019–2020 | 85% |
+| B.E. Electronics & Communication Engineering | Hindusthan Institute of Technology | 2022–2026 | CGPA: 7.51 |
+| HSC (Class XII) | Maharishi Vidhya Mandhir Hr Sec School | 2021–2022 | 70.83% |
+| SSLC (Class X) | N.S.M.V.P.S Higher Secondary School | 2019–2020 | 71% |
 
 ---
 
@@ -128,10 +133,8 @@ public class Sanjay {
 
 ```
 🧱 Spring Boot       → REST APIs, Dependency Injection, MVC
-📐 DSA               → Arrays, Linked Lists, Trees, Sorting
+📐 DSA               → Linked Lists, Trees, Sorting
 🗄️  Database Design  → Normalization, Indexing, Query Optimization
-🌐 React.js          → Components, State, Hooks, Responsive UI
-⚙️  System Design    → Scalability, Design Patterns, Architecture
 ```
 
 ---
