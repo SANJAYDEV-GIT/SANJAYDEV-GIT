@@ -28,11 +28,11 @@ public class Sanjay {
     private final String location   = "Tamil Nadu, India 🇮🇳";
     private final String degree     = "B.E. ECE @ Hindusthan Institute";
     private final String graduation = "2026";
-    private final float  cgpa       = 8.20f;
+    private final float  cgpa       = 7.51f;
 
     private final String[] skills = {
         "Core Java", "OOP", "JDBC",
-        "HTML", "CSS", "JavaScript",
+        "HTML", "CSS", "JavaScript","React.js"
         "MySQL", "Oracle SQL", "Git"
     };
 
