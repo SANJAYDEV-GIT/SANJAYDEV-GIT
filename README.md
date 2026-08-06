@@ -1,18 +1,27 @@
-## Hi there 👋
+public class Sanjay {
 
-<!--
-**SANJAYDEV-GIT/SANJAYDEV-GIT** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-a
-Here are some ideas to get you started:
+    private final String name       = "Sanjay";
+    private final String location   = "Tamil Nadu, India 🇮🇳";
+    private final String degree     = "B.E. ECE @ Hindusthan Institute of Technology";
+    private final String graduation = "2026";
+    private final float  cgpa       = 8.20f;
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+    private final String[] stack = {
+        "Core Java", "OOP", "JDBC",
+        "HTML", "CSS", "JavaScript",
+        "MySQL", "Oracle SQL", "Git"
+    };
 
-<h2>Under development</h2>
+    private final String[] currentlyLearning = {
+        "Spring Boot", "REST APIs",
+        "Data Structures & Algorithms",
+        "System Design Basics"
+    };
+
+    private final String funFact =
+        "I'm passionate about building scalable applications ⚡";
+
+    public String motto() {
+        return "Write clean code. Build real things. Keep learning. 🚀";
+    }
+}
